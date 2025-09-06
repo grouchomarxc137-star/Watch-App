@@ -1,0 +1,14 @@
+C:\Users\yugi\Documents\cSharpProjects\watchAppV2\obj\Debug\net9.0\watchAppV2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yugi\Documents\cSharpProjects\watchAppV2\obj\Debug\net9.0\watchAppV2.AssemblyInfoInputs.cache
+C:\Users\yugi\Documents\cSharpProjects\watchAppV2\obj\Debug\net9.0\watchAppV2.AssemblyInfo.cs
+C:\Users\yugi\Documents\cSharpProjects\watchAppV2\obj\Debug\net9.0\watchAppV2.csproj.CoreCompileInputs.cache
+C:\Users\yugi\Documents\cSharpProjects\watchAppV2\bin\Debug\net9.0\watchAppV2.exe
+C:\Users\yugi\Documents\cSharpProjects\watchAppV2\bin\Debug\net9.0\watchAppV2.deps.json
+C:\Users\yugi\Documents\cSharpProjects\watchAppV2\bin\Debug\net9.0\watchAppV2.runtimeconfig.json
+C:\Users\yugi\Documents\cSharpProjects\watchAppV2\bin\Debug\net9.0\watchAppV2.dll
+C:\Users\yugi\Documents\cSharpProjects\watchAppV2\bin\Debug\net9.0\watchAppV2.pdb
+C:\Users\yugi\Documents\cSharpProjects\watchAppV2\obj\Debug\net9.0\watchAppV2.dll
+C:\Users\yugi\Documents\cSharpProjects\watchAppV2\obj\Debug\net9.0\refint\watchAppV2.dll
+C:\Users\yugi\Documents\cSharpProjects\watchAppV2\obj\Debug\net9.0\watchAppV2.pdb
+C:\Users\yugi\Documents\cSharpProjects\watchAppV2\obj\Debug\net9.0\watchAppV2.genruntimeconfig.cache
+C:\Users\yugi\Documents\cSharpProjects\watchAppV2\obj\Debug\net9.0\ref\watchAppV2.dll
